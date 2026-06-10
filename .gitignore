@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment (too large, ~1GB)
+venv/
+
+# Dataset (too large, download via torchvision)
+data/
+
+# Generated outputs (keep .gitkeep)
+outputs/best_model.pth
+outputs/model_name.txt
+outputs/*.png
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Report
+report/
